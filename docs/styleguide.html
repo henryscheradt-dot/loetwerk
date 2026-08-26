@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lötwerk – Design-Styleguide</title>
+  <link rel="stylesheet" href="styleguide.css">
+</head>
+<body>
+
+  <!-- Dokument-Banner -->
+  <header class="doc-banner">
+    <div class="container doc-banner__inner">
+      <span class="doc-banner__badge">Intern · Design-System</span>
+      <h1 class="doc-banner__title">Lötwerk – Styleguide</h1>
+      <p class="doc-banner__sub">Grundlage: hochwertige Elektronik-Werkstatt · 80 % Werkstatt, 20 % Maker</p>
+    </div>
+  </header>
+
+  <!-- Layout: Sidebar + Inhalt -->
+  <div class="layout container">
+    <nav class="sidebar">
+      <p class="sidebar__label">Inhalt</p>
+      <ul class="sidebar__list">
+        <li><a href="#grundlagen">Grundlagen</a></li>
+        <li><a href="#stimmung">Grundstimmung</a></li>
+        <li><a href="#farbwelt">Farbwelt</a></li>
+        <li><a href="#typografie">Typografie</a></li>
+        <li><a href="#logo">Logo</a></li>
+        <li><a href="#buttons">Buttons &amp; UI</a></li>
+        <li><a href="#formen">Formensprache</a></li>
+        <li><a href="#texturen">Oberflächen &amp; Texturen</a></li>
+        <li><a href="#grafik">Grafische Elemente</a></li>
+        <li><a href="#bilder">Bildsprache</a></li>
+        <li><a href="#layout">Layout</a></li>
+        <li><a href="#ux">UX &amp; Ansprache</a></li>
+        <li><a href="#regel">Design-Regel</a></li>
+      </ul>
+    </nav>
+
+    <main class="content">
+
+      <!-- 1. Grundlagen -->
+      <section class="doc" id="grundlagen">
+        <h2>1 · Grundlagen</h2>
+        <p class="doc__intro">Lötwerk ist ein Handwerksunternehmen mit Fokus auf Einsteigerkurse zum Löten und zur Elektronik.</p>
+
+        <div class="grid grid--3">
+          <div class="tile">
+            <h3>Zielgruppe</h3>
+            <p>Primär Jugendliche bis Mitte 20, grundsätzlich keine Altersgrenze. Anfänger müssen sich willkommen und nicht überfordert fühlen.</p>
+          </div>
+          <div class="tile">
+            <h3>Markenwerte</h3>
+            <p><strong>Werkstatt</strong> · <strong>Professionell</strong> · <strong>Gemeinschaftlich</strong></p>
+          </div>
+          <div class="tile">
+            <h3>Designgewichtung</h3>
+            <div class="bar"><span class="bar__80">80% Werkstatt</span><span class="bar__20">20% Maker</span></div>
+          </div>
+        </div>
+
+        <p class="doc__note">
+          Die Website soll sich wie eine echte, hochwertige Werkstatt anfühlen – nicht wie eine Schule,
+          ein klassischer Bildungsträger oder ein modernes Tech-Startup. Sie soll vermitteln:
+          echtes Handwerk, professionelles Arbeiten, gemeinsames Lernen, „Ich kann das selbst bauen" und eine offene, unkomplizierte Atmosphäre.
+        </p>
+      </section>
+
+      <!-- 2. Grundstimmung -->
+      <section class="doc" id="stimmung">
+        <h2>2 · Grundstimmung</h2>
+        <div class="grid grid--2">
+          <div class="tile">
+            <h3>Ja</h3>
+            <ul class="check">
+              <li>dunkel &amp; hochwertig</li>
+              <li>handwerklich &amp; präzise</li>
+              <li>professionell</li>
+              <li>warm &amp; zugänglich</li>
+              <li>authentisch</li>
+            </ul>
+          </div>
+          <div class="tile">
+            <h3>Nein</h3>
+            <ul class="cross">
+              <li>futuristisch / neonlastig</li>
+              <li>verspielt / kindlich / Gaming</li>
+              <li>Cyberpunk-Stil</li>
+              <li>chaotische, schmutzige Werkstattoptik</li>
+              <li>grungige Gestaltung</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Farbwelt -->
+      <section class="doc" id="farbwelt">
+        <h2>3 · Farbwelt</h2>
+        <p class="doc__intro">
+          Dunkle, industrielle Grundlage mit warmen Werkstattfarben. Dunkel dominiert, warme Töne als gezielter Akzent.
+          Keine großflächigen grellen oder neonartigen Farben.
+        </p>
+
+        <h3>Basis – dunkle Metalltöne</h3>
+        <div class="swatches">
+          <div class="swatch">
+            <div class="swatch__color" style="background:#0d0d0d"></div>
+            <p class="swatch__name">Tiefschwarz</p>
+            <code>#0d0d0d</code>
+            <p class="swatch__use">Footer, tiefste Flächen</p>
+          </div>
+          <div class="swatch">
+            <div class="swatch__color" style="background:#141414"></div>
+            <p class="swatch__name">Anthrazit</p>
+            <code>#141414</code>
+            <p class="swatch__use">Seitenhintergrund</p>
+          </div>
+          <div class="swatch">
+            <div class="swatch__color" style="background:#1e1e1e"></div>
+            <p class="swatch__name">Steingrau</p>
+            <code>#1E1E1E</code>
+            <p class="swatch__use">Abschnitts- / Kartenflächen</p>
+          </div>
+          <div class="swatch">
+            <div class="swatch__color" style="background:#2a2a2a"></div>
+            <p class="swatch__name">Stahlgrau</p>
+            <code>#2A2A2A</code>
+            <p class="swatch__use">Border, Hover-Flächen</p>
+          </div>
+        </div>
+
+        <h3 class="mgt">Akzente – warme Kupfer-/Messingtöne</h3>
+        <div class="swatches">
+          <div class="swatch swatch--accent">
+            <div class="swatch__color" style="background:#b05c2a"></div>
+            <p class="swatch__name">Kupfer (Primärakzent)</p>
+            <code>#B05C2A</code>
+            <p class="swatch__use">Buttons, Links, Headlines</p>
+          </div>
+          <div class="swatch swatch--accent">
+            <div class="swatch__color" style="background:#d97b3f"></div>
+            <p class="swatch__name">Messing (hell)</p>
+            <code>#D97B3F</code>
+            <p class="swatch__use">Hover, Aufhellung</p>
+          </div>
+          <div class="swatch swatch--accent">
+            <div class="swatch__color" style="background:#8a4621"></div>
+            <p class="swatch__name">Rostbraun (gedämpft)</p>
+            <code>#8A4621</code>
+            <p class="swatch__use">untergeordnete Akzente</p>
+          </div>
+        </div>
+
+        <div class="doc__note doc__note--warn">
+          <strong>Finale Akzentfarbe offen.</strong> Der Kupferwert <code>#B05C2A</code> ist die aktuelle Basis
+          und im weiteren Prozess zu bestätigen. Grundregel: <em>Dunkle Farben dominieren, warme Farben werden gezielt gesetzt.</em>
+        </div>
+
+        <pre class="code">:root {
+  --bg:        #141414;
+  --bg-alt:    #1E1E1E;
+  --steel:     #2A2A2A;
+  --ink:       #0D0D0D;
+  --accent:    #B05C2A;   /* final zu bestätigen */
+  --accent-hi: #D97B3F;
+  --accent-lo: #8A4621;
+  --text:      #F2F2F2;
+  --text-dim:  #B9B9B9;
+}</pre>
+      </section>
+
+      <!-- 4. Typografie -->
+      <section class="doc" id="typografie">
+        <h2>4 · Typografie</h2>
+        <p class="doc__intro">Handwerklich und charaktervoll, aber immer lesbar. Kräftige Headlines, ruhiger Fließtext.</p>
+
+        <div class="grid grid--2">
+          <div class="tile">
+            <h3>Überschriften</h3>
+            <p class="font-demo font-demo--head">Werkstatt &amp; Kopf</p>
+            <p class="font-demo font-demo--head">LÖTWERK</p>
+            <p class="tile__meta">z.B. <code>Oswald</code> (600–700) · kräftig, markant, leicht handwerklich</p>
+            <ul class="cross">
+              <li>Sci-Fi / Gaming-Schriften</li>
+              <li>übermäßig dekorative Schriften</li>
+              <li>Comic-Schriften</li>
+            </ul>
+          </div>
+          <div class="tile">
+            <h3>Fließtext</h3>
+            <p class="font-demo">Löten ist ein echtes Handwerk – ruhig, klar und gut lesbar.</p>
+            <p class="tile__meta">z.B. <code>Inter</code> oder <code>Segoe UI</code> · sehr gut lesbar, professionell, digital</p>
+          </div>
+        </div>
+
+        <h3 class="tus">Größenskala</h3>
+        <div class="type-scale">
+          <div class="type-scale__row"><span class="type-scale__label">H1 / 3rem</span><span class="type-scale__sample ts-h1">Überschrift</span></div>
+          <div class="type-scale__row"><span class="type-scale__label">H2 / 2rem</span><span class="type-scale__sample ts-h2">Abschnittstitel</span></div>
+          <div class="type-scale__row"><span class="type-scale__label">H3 / 1.2rem</span><span class="type-scale__sample ts-h3">Untertitel</span></div>
+          <div class="type-scale__row"><span class="type-scale__label">Body / 1rem</span><span class="type-scale__sample ts-body">Fließtext</span></div>
+        </div>
+      </section>
+
+      <!-- 5. Logo -->
+      <section class="doc" id="logo">
+        <h2>5 · Logo</h2>
+        <p class="doc__intro">Kräftig, robust, handwerklich, prägnant, gut lesbar, zeitlos – wie ein Werkstattschild.</p>
+        <div class="logo-demo">
+          <span class="logo-demo__mark">LÖT<span>WERK</span></span>
+        </div>
+        <div class="grid grid--2">
+          <div class="tile">
+            <h3>Richtung</h3>
+            <ul class="check">
+              <li>kräftig &amp; robust</li>
+              <li>handwerklich &amp; prägnant</li>
+              <li>zeitlos</li>
+              <li>Name „Lötwerk“ mit starker Präsenz</li>
+            </ul>
+          </div>
+          <div class="tile">
+            <h3>Nicht</h3>
+            <ul class="cross">
+              <li>futuristisch / Gaming</li>
+              <li>übermäßig komplexes Elektronik-Symbol</li>
+              <li>verspieltes Jugendlogo</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Buttons & UI -->
+      <section class="doc" id="buttons">
+        <h2>6 · Buttons &amp; UI</h2>
+        <p class="doc__intro">Robust, funktional, hochwertig. Klare rechteckige Formen, dezente Borders, warme Akzente für Aktionen.</p>
+        <div class="ui-row">
+          <button class="btn btn--primary">Kurs buchen</button>
+          <button class="btn btn--outline">Kurs entdecken</button>
+          <a class="link" href="#">Text-Link</a>
+        </div>
+        <pre class="code">.btn { border-radius: 4px; font-weight: 600; }
+.btn--primary { background: var(--accent); }
+.btn--outline { border: 2px solid var(--accent); }</pre>
+        <ul class="cross tile__list">
+          <li>keine übermäßig pillenförmigen Elemente</li>
+          <li>kein Glassmorphism / Neon-Glow / HUD</li>
+        </ul>
+      </section>
+
+      <!-- 7. Formensprache -->
+      <section class="doc" id="formen">
+        <h2>7 · Formensprache</h2>
+        <p class="doc__intro">Robust statt verspielt. Klare Kanten, leichte Rundungen, sparsamer Border-Radius.</p>
+        <div class="shapes">
+          <div class="shape shape--sharp">0px</div>
+          <div class="shape shape--soft">8px</div>
+          <div class="shape shape--card">10px</div>
+        </div>
+        <pre class="code">.card  { border-radius: 10px; }  /* rechteckige Karten */
+.btn   { border-radius: 8px; }    /* leicht abgerundet  */
+.tag   { border-radius: 4px; }    /* technische Linien */</pre>
+      </section>
+
+      <!-- 8. Oberflächen & Texturen -->
+      <section class="doc" id="texturen">
+        <h2>8 · Oberflächen &amp; Texturen</h2>
+        <p class="doc__intro">
+          „Werkstatt“ bedeutet nicht „dreckig“. Saubere, hochwertige, dunkle metallische Flächen.
+          Dezente technische Muster erlaubt – kein Grunge, kein übermäßiger Rost, keine künstlichen Kratzer.
+        </p>
+        <div class="texture-demo">
+          <div class="texture texture--steel">Stahl</div>
+          <div class="texture texture--pcb">Platinen-Muster</div>
+          <div class="texture texture--line">Leiterbahnen</div>
+        </div>
+        <pre class="code">/* dezente Platine-Struktur als Hintergrund */
+background:
+  repeating-linear-gradient(45deg,
+    rgba(255,255,255,0.02) 0 2px,
+    transparent 2px 10px);
+background-color: var(--bg);</pre>
+      </section>
+
+      <!-- 9. Grafische Elemente -->
+      <section class="doc" id="grafik">
+        <h2>9 · Grafische Elemente</h2>
+        <p class="doc__intro">Leiterbahnen, technische Linien, Platinenstrukturen, kleine Markierungen – subtil, unterstützend, nicht ablenkend.</p>
+        <div class="graphics">
+          <div class="gfx gfx--line">───</div>
+          <div class="gfx gfx--pins">● ● ●</div>
+          <div class="gfx gfx--grid">▦</div>
+        </div>
+        <p class="doc__note">Diese Elemente begleiten Layout und Typografie, ohne vom Inhalt abzulenken.</p>
+      </section>
+
+      <!-- 10. Bildsprache -->
+      <section class="doc" id="bilder">
+        <h2>10 · Bildsprache</h2>
+        <p class="doc__intro">Dokumentarisch, hochwertig, nah dran am Handwerk. Prozess statt Pose.</p>
+        <div class="grid grid--2">
+          <div class="tile">
+            <h3>Fokus</h3>
+            <ul class="check">
+              <li>Hände beim Löten</li>
+              <li>Lötkolben, Platinen, Lötstellen</li>
+              <li>Kabel, Bauteile, Werkzeuge</li>
+              <li>Messgeräte, Werkbank, Material</li>
+              <li>Nah- &amp; Detailaufnahmen</li>
+            </ul>
+          </div>
+          <div class="tile">
+            <h3>Vermeiden</h3>
+            <ul class="cross">
+              <li>gestellte Stockfotos</li>
+              <li>lachende Business-Teams</li>
+              <li>generische Technologie-Bilder</li>
+              <li>futuristische 3D-Elektronik</li>
+              <li>sterile Laboroptik</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. Layout -->
+      <section class="doc" id="layout">
+        <h2>11 · Layout</h2>
+        <p class="doc__intro">Professionell, strukturiert, nie überladen. Klare Hierarchie, großzügige Abstände, starke Headlines.</p>
+        <ul class="check">
+          <li>klare Hierarchie &amp; gute visuelle Führung</li>
+          <li>großzügige Abstände</li>
+          <li>starke Headlines</li>
+          <li>kurze, verständliche Textblöcke</li>
+          <li>klare Call-to-Actions</li>
+          <li>große Bilder kombiniert mit technischen Details</li>
+        </ul>
+      </section>
+
+      <!-- 12. UX & Ansprache -->
+      <section class="doc" id="ux">
+        <h2>12 · UX &amp; Zielgruppenansprache</h2>
+        <p class="doc__intro">
+          Ein Anfänger muss sich sofort zurechtfinden. Ton: „Du kannst das lernen.“ – ernst nehmen, keine unnötigen Hürden.
+        </p>
+        <h3 class="tus">Die Seite muss schnell beantworten:</h3>
+        <ol class="check">
+          <li>Was ist Lötwerk?</li>
+          <li>Was lerne ich?</li>
+          <li>Für wen ist der Kurs?</li>
+          <li>Muss ich Vorkenntnisse haben?</li>
+          <li>Was brauche ich?</li>
+          <li>Was kann ich am Ende selbst?</li>
+          <li>Wann finden Kurse statt?</li>
+          <li>Wie kann ich teilnehmen?</li>
+        </ol>
+      </section>
+
+      <!-- 13. Design-Regel -->
+      <section class="doc doc--final" id="regel">
+        <h2>13 · Design-Regel</h2>
+        <blockquote class="rule">
+          „Passt das zu einer hochwertigen, professionellen Elektronik-Werkstatt, in der Menschen
+          gemeinsam lernen, selbst zu löten?“
+        </blockquote>
+        <p class="doc__note">
+          Wenn ein Element zu stark nach SaaS, Gaming, Cyberpunk, Schule, Kinderwebsite oder generischem Start-up
+          aussieht – wird es verworfen oder angepasst. Die Website soll sich wie eine digitale Verlängerung der Lötwerkstatt anfühlen.
+        </p>
+        <div class="grid grid--2">
+          <div class="tile">
+            <h3>Erste Eindruck</h3>
+            <ul class="check">
+              <li>„Das sieht nach einer echten Werkstatt aus.“</li>
+              <li>„Hier wird professionell gearbeitet.“</li>
+              <li>„Technik – aber ich muss kein Profi sein.“</li>
+              <li>„Hier kann ich selbst etwas bauen.“</li>
+            </ul>
+          </div>
+          <div class="tile">
+            <h3>Vermeiden, wenn es wirkt wie</h3>
+            <ul class="cross">
+              <li>SaaS-Landingpage</li>
+              <li>Gaming / Cyberpunk</li>
+              <li>Schule / Kinderwebsite</li>
+              <li>generisches Start-up</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="doc-footer">
+    <div class="container">Lötwerk – Design-Styleguide · v1 · Werkstatt &amp; Elektronik</div>
+  </footer>
+
+</body>
+</html>
